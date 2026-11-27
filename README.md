@@ -15,3 +15,6 @@ Header avec logo transparent, titre incliné et ruban SVG bleu/or. Footer mobile
 
 ## Ajustement après comparaison avec la capture fournie
 Hero mobile raccourci et nouvelle photographie ; cartes de services compactes, entièrement cliquables vers WhatsApp ; comparateur avec flèche dorée SVG ; équipements marqués ZENVIXO ; étapes compactes et FAQ conservée sur desktop uniquement. Rendu basé sur la comparaison des images fournies ; aucune nouvelle capture navigateur validée.
+
+## Bannière de comparaison
+Le comparateur interactif est remplacé par une image complète générée en haute résolution, incluant la diagonale blanche, la flèche jaune et les libellés. Fichier : assets/images/avant-apres-banner.webp. Affichage responsive sans superposition HTML ; légende d’illustration conservée.

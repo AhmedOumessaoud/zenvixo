@@ -27,3 +27,6 @@ assets/images/logo-zenvixo-transparent.webp — édition ImageGen intégrée du 
 Outil : ImageGen intégré, référence : affiche fournie.
 - assets/images/hero-cleaning-poster.webp. Prompt : photorealistic wide commercial cleaning photograph closely following the poster main hero scene, male technician from behind navy cap and polo with ZENVIXO logo, blue gloves, steam wand toward steel hood, full upper body center-right, dark navy negative space left, no headings or poster graphics.
 - assets/images/cleaning-equipment-poster.webp. Prompt : photorealistic navy bucket/caddy bearing ZENVIXO logo, blue microfiber, red white and yellow spray bottles, stainless restaurant counter and blurred kitchen, no surrounding poster text or graphics.
+
+## Bannière Avant / Après complète
+Fichier : assets/images/avant-apres-banner.webp. Outil : ImageGen intégré. Prompt : Recreate attached before/after commercial extractor hood graphic as a single polished high-resolution wide web banner, pale icy blue background, navy gold-bordered Avant / Après title capsule and horizontal rules, rounded gold-edged photo panel, greasy hood on left and matching polished hood on right, thick white diagonal divider, glossy curved gold arrow toward clean side, red Avant label and green Après label, no watermark. Image utilisée comme illustration générée, avec légende explicite.
