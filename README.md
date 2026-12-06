@@ -18,3 +18,6 @@ Hero mobile raccourci et nouvelle photographie ; cartes de services compactes, e
 
 ## Bannière de comparaison
 Le comparateur interactif est remplacé par une image complète générée en haute résolution, incluant la diagonale blanche, la flèche jaune et les libellés. Fichier : assets/images/avant-apres-banner.webp. Affichage responsive sans superposition HTML ; légende d’illustration conservée.
+
+## Services expliqu?s en darija
+Section #services-ar, RTL, quatre cartes : r?frig?rateurs encrass?s, hottes/filtres, conduits et ventilateur d?extraction. Deux cartes par ligne sur mobile, quatre sur grand ?cran. Liens WhatsApp avec messages arabes personnalis?s. Photos g?n?r?es identifi?es comme illustrations.

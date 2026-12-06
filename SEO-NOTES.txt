@@ -1,0 +1,9 @@
+SEO — www.zenvixo.ma
+
+Implemented: local title and description; canonical www HTTPS; matching social metadata; LocalBusiness, WebSite and WebPage JSON-LD; service catalog without invented prices, hours, reviews or street address; visible Tanger service copy; robots and single canonical sitemap URL.
+
+Live HTTP check: homepage, robots.txt and sitemap.xml return 200; non-www redirects to www. The public homepage still has the old title and does not contain the new Arabic section. These changes are local and must be deployed before requesting another crawl.
+
+After deployment: Google Search Console > URL Inspection > https://www.zenvixo.ma/ > Test live URL > Request indexing. Submit sitemap.xml in Sitemaps. Check Google-selected canonical and indexing report. No Search Console account was accessed and no indexing request was submitted by the assistant.
+
+No guarantee of ranking, indexing, or enhanced search appearance. Do not invent business address, reviews, or certificates for structured data.
